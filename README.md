@@ -9,7 +9,7 @@ Result in one paragraph
 An RBF-kernel SVM reaches a test macro F1 of 0.989 (give or take 0.011). The baseline, which labels an image by the nearest average image of each digit, scores 0.876 (give or take 0.032) on the same test set. The improvement is 0.113 macro F1 (give or take 0.032), so the model clearly beats the baseline by more than test-set noise. "Give or take" is half the width of a 95% bootstrap interval (2,000 resamples of the 360 test images).
 
 What is in this folder
-project-4/
+project-4/ 
 ├── data/raw/digits.csv   the dataset, cached once so everything runs offline
 ├── notebook.ipynb        the full record: every phase, decisions written in markdown
 ├── poster.pdf            the one-page, landscape summary
